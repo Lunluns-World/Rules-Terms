@@ -14,6 +14,8 @@
 | 隱私權條款 | [Privacy.md](Privacy.md) | 所有服務 |
 | 管理人員列表 | [Staff.md](Staff.md) | 管理人員身分確認 |
 
+[Staff-Discord.md](Staff-Discord.md) 是貼到 Discord #┣🧑‍💼┃管理人員列表 用的版本（Discord 不支援表格），修改 Staff.md 時請一起更新。
+
 ## 版本與生效日
 
 - 每次發布之版本請見 [Releases](../../releases)，附有當時之條款全文及修改紀錄。
